@@ -1,4 +1,4 @@
-Karate API - Restful Booker
+## Karate API - Restful Booker
 
 ## Project Overview
 
@@ -14,6 +14,8 @@ JUnit 5
 
 ## Project Structure
 
+```
+
 Karate_RestfulBooker/
 │
 ├── pom.xml                        # Maven dependencies and build configuration
@@ -24,7 +26,8 @@ Karate_RestfulBooker/
 |           │      └── RestfulBooker.feature    
 │           └── runners/
 │                  └── RestfulBookerRunner.java           
-                     
+
+```                   
 
 ## Test Scenarios
 
